@@ -195,6 +195,7 @@ fieldset { border: 0; padding: 0; margin: 0 0 16px; }
 
 /* ---------- Larger screens ---------- */
 @media (min-width: 600px) {
+  .chips { flex-wrap: wrap; overflow: visible; }
   .cards { grid-template-columns: repeat(2, 1fr); }
   .gallery { grid-template-columns: repeat(3, 1fr); }
   .people { grid-template-columns: repeat(2, 1fr); }
@@ -206,15 +207,20 @@ fieldset { border: 0; padding: 0; margin: 0 0 16px; }
   .hero .hero-text { padding: 50px 40px; }
   .hero .hero-text > * { max-width: 760px; }
   .menu-btn { display: none; }
-  .header-bar { padding: 10px 20px; }
-  .logo img { height: 46px; }
-  .site-nav { display: block !important; background: transparent; border: 0; flex: 1; margin: 0; }
-  .site-nav ul { display: flex; justify-content: flex-end; flex-wrap: wrap; padding: 0; gap: 2px; }
-  .site-nav li.sub { display: none; }
-  .site-nav a { border: 0; padding: 10px 11px; border-radius: 999px; font-size: .9rem; }
+  .header-bar { flex-direction: column; align-items: center; gap: 6px; padding: 12px 20px 10px; max-width: 1240px; }
+  .logo img { height: 44px; }
+  .site-nav { display: block !important; background: transparent; border: 0; flex: none; width: 100%; margin: 0; }
+  .site-nav ul { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; padding: 0; gap: 2px 4px; }
+  .site-nav li.sub, .site-nav li.nav-home { display: none; }
+  .site-nav a { border: 0; padding: 8px 13px; border-radius: 999px; font-size: .92rem; white-space: nowrap; }
+  .site-nav a:hover { background: rgba(255,255,255,.55); }
   .site-nav a[aria-current="page"] { background: #fff; }
+  .site-nav li.nav-donate { margin-left: 8px; }
+  .site-nav li.nav-donate a { background: var(--water); color: #fff; padding: 8px 20px; }
+  .site-nav li.nav-donate a:hover, .site-nav li.nav-donate a[aria-current="page"] { background: var(--deep); color: #fff; }
   .nav-cta { display: none; }
-  .header-bar { flex-wrap: nowrap; }
+  .project { scroll-margin-top: 120px; }
+  html { scroll-padding-top: 120px; }
   .cards { grid-template-columns: repeat(3, 1fr); }
   .cards.two { grid-template-columns: repeat(2, 1fr); }
   .people { grid-template-columns: repeat(3, 1fr); }
